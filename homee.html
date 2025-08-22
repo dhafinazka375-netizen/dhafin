@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <style>
+    /* Background gradient full */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff0057, #ff7b00, #ffcd00, #9333ea);
+      color: #111;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: transparent;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: white !important;
+    }
+
+    .nav-link {
+      color: white !important;
+      margin-right: 15px;
+    }
+
+    .btn-contact {
+      background-color: white;
+      color: red;
+      border-radius: 20px;
+      font-weight: bold;
+      padding: 5px 15px;
+    }
+
+    /* Hero section */
+    .hero-text {
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: black;
+    }
+
+    .hero-subtext {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+      max-width: 500px;
+    }
+
+    /* Card Payment Box */
+    .payment-card {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Dashboard box */
+    .dashboard {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+      font-size: 14px;
+    }
+
+    .stat {
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg px-4">
+    <a class="navbar-brand" href="#">stripe</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Developers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Sign in</a></li>
+        <li class="nav-item"><a class="btn btn-contact" href="#">Contact sales</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="container mt-5">
+    <div class="row align-items-center">
+      <!-- Text -->
+      <div class="col-md-6">
+        <h1 class="hero-text">
+          Financial <br>
+          infrastructure <br>
+          <span style="color:#f97316;">to grow your revenue</span>
+        </h1>
+        <p class="hero-subtext">
+          Join the millions of companies that use Stripe to accept payments online and in person, embed financial services, power custom revenue models, and build a more profitable business.
+        </p>
+      </div>
+
+      <!-- Payment card + Dashboard -->
+      <div class="col-md-6">
+        <div class="payment-card mb-4">
+          <h5>Abstraction Magazine</h5>
+          <p>$19 per month</p>
+          <button class="btn btn-dark w-100 mb-2"> Pay</button>
+          <p class="text-center">Or pay with card</p>
+          <input type="email" class="form-control mb-2" placeholder="Email">
+          <input type="text" class="form-control mb-2" placeholder="Card number">
+          <div class="row">
+            <div class="col"><input type="text" class="form-control mb-2" placeholder="MM / YY"></div>
+            <div class="col"><input type="text" class="form-control mb-2" placeholder="CVC"></div>
+          </div>
+          <input type="text" class="form-control mb-2" placeholder="Country or region">
+          <input type="text" class="form-control mb-2" placeholder="ZIP">
+          <button class="btn btn-primary w-100">Pay</button>
+        </div>
+
+        <div class="dashboard">
+          <div class="stat">
+            <strong>Net volume</strong> <br>
+            <span style="font-size:20px;">$3,528,198.72</span>
+          </div>
+          <div class="stat">
+            <strong>Net volume from sales</strong> <br>
+            $39,274.29 (+32.8%)
+          </div>
+          <div class="stat">
+            <strong>New customers</strong> <br>
+            37
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
